@@ -1,4 +1,4 @@
-name = "keyblitz-worker"
+name = "keys-worker"
 main = "index.ts"
 compatibility_flags = ["nodejs_compat_v2"]
 compatibility_date = "2025-03-20"

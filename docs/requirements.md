@@ -1,4 +1,4 @@
-# KeyBlitz — Multiplayer Architecture
+# keys — Multiplayer Architecture
 
 Version 1.0 · Real-time multiplayer typing race, anonymous players, no user limit.
 
@@ -6,7 +6,7 @@ Version 1.0 · Real-time multiplayer typing race, anonymous players, no user lim
 
 ## 1. Overview
 
-KeyBlitz lets a creator start a race, share a link, and have any number of
+keys lets a creator start a race, share a link, and have any number of
 players join with just a username (no login). When the creator starts, all
 players race the same passage in real time. The top players' cursors are
 broadcast live to everyone to create competitive pressure. When the race
@@ -54,7 +54,7 @@ WebSocket connection needed.
 1. Creator opens the app → client calls an endpoint to create a room →
    backend generates a short `roomCode`, creates/initializes the
    corresponding Durable Object, returns a shareable URL:
-   `keyblitz.app/race/[roomCode]`.
+   `keys.app/race/[roomCode]`.
 2. Any player opens that URL, enters a username, and the client opens a
    WebSocket to a route that resolves to that same Durable Object via
    `env.ROOM.idFromName(roomCode)`.

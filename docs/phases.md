@@ -1,4 +1,4 @@
-# KeyBlitz Multiplayer — Phase Tracker
+# keys Multiplayer — Phase Tracker
 
 Status legend: 🔄 In progress · ✅ Complete · ❌ Blocked · ⏳ Pending
 

@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to KeyBlitz are logged here.  
+All notable changes to keys are logged here.  
 Format: `[Phase N] YYYY-MM-DD — description`
 
 ---

@@ -4,4 +4,4 @@
 #
 # To set secrets in production:  wrangler secret put MONGODB_URI
 
-MONGODB_URI="mongodb+srv://<username>:<password>@<cluster>.mongodb.net/?retryWrites=true&w=majority&appName=keyblitz"
+MONGODB_URI="mongodb+srv://<username>:<password>@<cluster>.mongodb.net/?retryWrites=true&w=majority&appName=keys"

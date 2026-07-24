@@ -1,4 +1,4 @@
-# KeyBlitz v2 — Claude Context
+# keys v2 — Claude Context
 
 ## What this is
 
@@ -101,7 +101,7 @@ src/
 │   ├── GhostCursor.tsx          # Drives ghost cursor setInterval ticks (no DOM, wraps children)
 │   ├── Header.tsx               # Top nav with Logo only (theme switcher removed)
 │   ├── KeyboardInputHandler.tsx # Global keydown handler when input is unfocused (re-focuses on any key)
-│   ├── Logo.tsx                 # KeyBlitz SVG logo
+│   ├── Logo.tsx                 # keys SVG logo
 │   ├── ParagraphDisplay.tsx     # Animated word list + text cursor overlay
 │   ├── RestartButton.tsx        # Restart button rendered in (main)/layout.tsx (Tab+Enter shortcut unused)
 │   ├── ShowWordWithCursor.tsx   # Renders one word + ghost cursor bar(s) at the correct position
